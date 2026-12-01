@@ -1,0 +1,12 @@
+{
+  "name": "tiktok-username-checker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Best-effort TikTok public profile username checker",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
